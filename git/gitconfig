@@ -1,0 +1,10 @@
+# This is Git's per-user configuration file.
+[user]
+	name = Martin Stoffel
+	email = martin.adam.stoffel@gmail.com
+# Please adapt and uncomment the following lines:
+#	name = Martin Stoffel
+#	email = martin.adam.stoffel@gmail.com
+[http]
+	version = HTTP/1.1
+	postBuffer = 524288000

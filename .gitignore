@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Backups
+*.backup
+*.bak
+*.old
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# Private/sensitive files
+*_private
+*_secret
+.env
