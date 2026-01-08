@@ -1,6 +1,6 @@
-# My Dotfiles
+# dotfiles
 
-My personal terminal configuration for macOS with zsh, Oh My Zsh, and Powerlevel10k.
+macOS with zsh, Oh My Zsh, and Powerlevel10k.
 
 ## What's Included
 
@@ -12,8 +12,6 @@ My personal terminal configuration for macOS with zsh, Oh My Zsh, and Powerlevel
   - zsh-autosuggestions
 
 ## Prerequisites
-
-Before installing these dotfiles, make sure you have:
 
 1. **Homebrew** (macOS package manager)
    ```bash
